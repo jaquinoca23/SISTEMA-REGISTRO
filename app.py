@@ -2,6 +2,8 @@ from flask import Flask, request, jsonify, render_template, send_from_directory
 from models import insertar_huesped, obtener_huespedes, filtrar_por_fechas, filtrar_por_dni
 import os
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 
